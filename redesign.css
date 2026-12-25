@@ -1,0 +1,33 @@
+/* Local illustration sheet, generated for Tamrin Man. No remote tracking or image requests. */
+:root{--bg:#0b141a;--panel:#17272d;--line:#31464d;--green:#b7ef72;--muted:#b4c7cc}
+body{background:radial-gradient(ellipse at 100% 0%,#1a382d 0,transparent 380px),var(--bg);color:#eff7f5}
+main{max-width:760px;padding-top:calc(16px + env(safe-area-inset-top))}
+header{gap:8px;margin-bottom:14px}
+header .brand{white-space:nowrap;font-size:clamp(20px,5.4vw,25px)}
+header .row{justify-content:flex-end;gap:4px!important;flex-wrap:wrap}
+header .row button{font-size:12px;padding:8px 9px;min-height:44px}
+header button[aria-label="پشتیبان ابری"]{border-color:#84b65b;color:var(--green);background:#22392d}
+main>section::before{content:"";display:block;width:100%;aspect-ratio:3.37;background-image:url('section-art.webp');background-repeat:no-repeat;background-size:200% auto;background-color:#172c29;border:1px solid #476459;border-radius:20px;margin-bottom:15px;box-shadow:0 6px 21px #0004}
+#home::before{background-position:0 3%}
+#workout::before{background-position:100% 3%}
+#food::before{background-position:0 36%}
+#progress::before{background-position:100% 36%}
+#goal::before{background-position:0 67%}
+#safety::before{background-position:100% 67%}
+#camera::before{background-position:0 98%}
+#profile::before{background-position:100% 98%}
+.card{box-shadow:0 3px 14px #0002}
+.hero{background:linear-gradient(130deg,#253f30,#15252c)}
+#home>.hero h1{font-size:clamp(25px,6.6vw,34px);line-height:1.55}
+#home .dashboard .stat{background:#10201f}
+.progress{background:#30483e}
+.progress i{background:linear-gradient(90deg,#84b960,var(--green))}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+nav{backdrop-filter:blur(14px);background:#111e21ed}
+nav button.active{box-shadow:0 3px 11px #a0df6b33}
+#cloud-dialog::backdrop{background:#070d12b8;backdrop-filter:blur(5px)}
+#cloud-dialog [hidden]{display:none!important}
+#cloud-dialog h2{margin-bottom:0}
+#cloud-status{overflow-wrap:anywhere;min-height:1.8em;color:var(--green)}
+@media(max-width:350px){header .row button{padding:6px;min-height:44px;font-size:11px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
